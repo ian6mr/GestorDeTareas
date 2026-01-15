@@ -1,5 +1,7 @@
 # Gestor de Tareas Simple
 
+Nuestro grupo está conformado por Ian, Pablo y Jorge.
+
 Gestor de tareas
 
 Pruebas Funcionales
